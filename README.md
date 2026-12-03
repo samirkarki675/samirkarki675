@@ -8,9 +8,9 @@ A **Full-Stack Developer** and recent graduate passionate about building clean, 
 
 | Category | Technologies |
 | :--- | :--- |
-| **Frontend** | HTML5, CSS3, JavaScript, TypeScript, React, Next.js, Tailwind CSS |
+| **Frontend** | JavaScript, TypeScript, React, Next.js, Tailwind CSS, HTML5, CSS3 |
 | **Backend & DB** | Node.js, Express, Python, RESTful APIs, PostgreSQL, MongoDB |
-| **Tools & Devops** | Git, GitHub, Docker, Postman, AWS, Vercel, Netlify |
+| **Tools & DevOps** | Git, GitHub CI/CD pipeline, Docker, Postman, Azure, AWS Vercel, Netlify |
 
 ---
 
@@ -19,7 +19,7 @@ A **Full-Stack Developer** and recent graduate passionate about building clean, 
 #### 📂 Personal Website
 > A brief 1-2 sentence description explaining what problem this app solves and who it is built for.
 * **Tech Stack:** React, Node.js, MongoDB, Tailwind CSS
-* [🔗 Live Demo](https://samirkarki-1234567890.github.io/samir-portfolio/) | [💻 Source Code](https://github.com/samirkarki-1234567890/samir-portfolio)
+* [🔗 Live Demo](https://samirkarki675.com.np) | [💻 Source Code](https://github.com/samirkarki-1234567890/samir-portfolio)
 
 #### 📂 Ontrack Company
 > A brief 1-2 sentence description explaining what problem this app solves and who it is built for.
