@@ -7,7 +7,7 @@
     <img src="https://shields.io" alt="Portfolio" />
   </a>
   &nbsp;
-  <a href="https://github.com">
+  <a href="https://github.com?tab=repositories">
     <img src="https://shields.io" alt="Repositories" />
   </a>
   &nbsp;
