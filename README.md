@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero.svg" alt="Samir Karki Hero Banner" width="100%" />
+  <img src="assets/hero.svg" alt="Samir Karki Hero Banner" width="100%" />
 
   <br/><br/>
 
