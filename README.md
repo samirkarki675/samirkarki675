@@ -39,8 +39,7 @@ A **Full-Stack Developer** and recent graduate passionate about building clean, 
 
 ### 📫 Let's Connect!
 
-* **LinkedIn:** [/in/your-linkedin-username](https://linkedin.com)
-* **Portfolio:** [yourportfolio.com](https://yourportfolio.com)
-* **Email:** your.email@domain.com
+* **LinkedIn:** [samir karki](https://www.linkedin.com/in/samir-karki-0291b433b/)
+* **Email:** samirkarki675@gmail.com
 
 ⚡ *Fun fact: The stats above update automatically every time I push code to GitHub!*
