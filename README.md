@@ -3,8 +3,15 @@
 
   <br/><br/>
 
-  <!-- Navigation Pills -->
-  <a href="https://samirkarki675.com.np"><img src="https://shields.io" /></a>
-  <a href="#selected-work"><img src="https://shields.io" /></a>
-  <a href="mailto:samirkarki675@gmail.com"><img src="https://shields.io" /></a>
+  <a href="https://samirkarki675.com.np">
+    <img src="https://shields.io" alt="Portfolio" />
+  </a>
+  &nbsp;
+  <a href="https://github.com">
+    <img src="https://shields.io" alt="Repositories" />
+  </a>
+  &nbsp;
+  <a href="mailto:samirkarki675@gmail.com">
+    <img src="https://shields.io" alt="Email" />
+  </a>
 </div>
