@@ -1,45 +1,10 @@
-# 👋 Hi, I'm Samir Karki
+<div align="center">
+  <img src="./assets/hero.svg" alt="Samir Karki Hero Banner" width="100%" />
 
-A **Full-Stack Developer** and recent graduate passionate about building clean, scalable, and user-centric web applications. I love turning complex problems into elegant, responsive digital solutions.
+  <br/><br/>
 
----
-
-### 🛠️ Tech Stack & Tools
-
-| Category | Technologies |
-| :--- | :--- |
-| **Frontend** | JavaScript, TypeScript, React, Next.js, Tailwind CSS, HTML5, CSS3 |
-| **Backend & DB** | Node.js, Express, Python, RESTful APIs, PostgreSQL, MongoDB |
-| **Tools & DevOps** | Git, GitHub CI/CD pipeline, Docker, Postman, Azure, AWS Vercel, Netlify |
-
----
-
-### 🚀 Featured Projects
-
-#### 📂 Personal Website
-> A brief 1-2 sentence description explaining what problem this app solves and who it is built for.
-* **Tech Stack:** React, Node.js, MongoDB, Tailwind CSS
-* [🔗 Live Demo](https://samirkarki675.com.np) | [💻 Source Code](https://github.com/samirkarki-1234567890/samir-portfolio)
-
-#### 📂 Ontrack Company
-> A brief 1-2 sentence description explaining what problem this app solves and who it is built for.
-* **Tech Stack:** Python, Express, PostgreSQL, Docker
-* [🔗 Live Demo](https://samirkarki-1234567890.github.io/OnTrack-site/) | [💻 Source Code](https://github.com/samirkarki-1234567890/OnTrack-site)
-
----
-
-### 📊 GitHub Analytics
-
-<p align="left">
-  <img src="https://vercel.app" alt="Samir's GitHub Stats" height="180px" />
-  <img src="https://vercel.app" alt="Top Languages" height="180px" />
-</p>
-
----
-
-### 📫 Let's Connect!
-
-* **LinkedIn:** [samir karki](https://www.linkedin.com/in/samir-karki-0291b433b/)
-* **Email:** samirkarki675@gmail.com
-
-⚡ *Fun fact: The stats above update automatically every time I push code to GitHub!*
+  <!-- Navigation Pills -->
+  <a href="https://samirkarki675.com.np"><img src="https://shields.io" /></a>
+  <a href="#selected-work"><img src="https://shields.io" /></a>
+  <a href="mailto:samirkarki675@gmail.com"><img src="https://shields.io" /></a>
+</div>
