@@ -4,14 +4,14 @@
   <br/><br/>
 
   <a href="https://samirkarki675.com.np">
-    <img src="https://shields.io" alt="Portfolio" />
+    <img src="assets/btn-portfolio.svg" alt="Portfolio" />
   </a>
-  &nbsp;
-  <a href="https://github.com?tab=repositories">
-    <img src="https://shields.io" alt="Repositories" />
+  &nbsp;&nbsp;
+  <a href="https://github.com">
+    <img src="assets/btn-repos.svg" alt="Repositories" />
   </a>
-  &nbsp;
+  &nbsp;&nbsp;
   <a href="mailto:samirkarki675@gmail.com">
-    <img src="https://shields.io" alt="Email" />
+    <img src="assets/btn-email.svg" alt="Email" />
   </a>
 </div>
